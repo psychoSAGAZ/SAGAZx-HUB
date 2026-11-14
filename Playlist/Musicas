@@ -170,6 +170,23 @@ createMusicDropdown("Vibe Tipo Festa", {
 -- Dropdown "Funk"
 createMusicDropdown("Funk", {
     ["Funk"] = {
+        {name = "frequencia infernal", id = "89198490801341"},
+        {name = "NitroNe ritimada", id = "109794531843693"},
+        {name = "bruxaria do draax", id = "99509840423912"},
+        {name = "montagem extreminadora", id = "83287654397479"},
+        {name = "bruxaria carnificina", id = "133252379616732"},
+        {name = "bruxaria trono", id = "72411825283910"},
+        {name = "Senta Na Pika", id = "91374876039851"},
+        {name = "aniquilação massiva", id = "135772975027358"},
+        {name = "Índio", id = "127815493088528"},
+        {name = "Bruxaria Derruba Noia", id = "108990536280174"},
+        {name = "ZN 20 24", id = "104805334951010"},
+        {name = "Fortnite Das Favelas", id = "82270381084035"},
+        {name = "SÓ MANDELÃO ORIGINAL", id = "113678341638659"},
+        {name = "Toma Vucadão", id = "105735122220612"},
+        {name = "Quer Fuder", id = "127015019433344"},
+        {name = "Flexiona a Xrc", id = "138277102518328"},
+        {name = "FIca D4", id = "102167035792818"},
         {name = "Branca De Neve", id = "99923240206657"},
         {name = "Sobe balao Desce princesa", id = "134282788217084"},
         {name = "FMND", id = "75553869931109"},
