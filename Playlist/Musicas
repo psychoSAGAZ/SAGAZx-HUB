@@ -170,6 +170,9 @@ createMusicDropdown("Vibe Tipo Festa", {
 -- Dropdown "Funk"
 createMusicDropdown("Funk", {
     ["Funk"] = {
+        {name = "Beat Tenebroso", id = "127275242574475"},
+        {name = "montagem elas gosta", id = "109027316780930"},
+        {name = "Montagem club dz7", id = "102700388552127"},
         {name = "frequencia infernal", id = "89198490801341"},
         {name = "NitroNe ritimada", id = "109794531843693"},
         {name = "bruxaria do draax", id = "99509840423912"},
@@ -456,6 +459,10 @@ createMusicDropdown("Funk", {
 -- Dropdown "Phonk"
 createMusicDropdown("Phonk", {
     ["Phonk"] = {
+        {name = "MONTAGEM NEKO", id = "88373878326532"},
+        {name = "Fazer Você Loca", id = "117467265581515"},
+        {name = "MT OBITA ESPECILY 12", id = "138280818263913"},
+        {name = "Bad Habit", id = "139557371055334"},
         {name = "cast aside", id = "135733391424853"},
         {name = "CELL!", id = "117634275895085"},
         {name = "FUNK TOMA TOMA", id = "115511303361086"},
@@ -665,6 +672,19 @@ createMusicDropdown("Phonk", {
 -- Dropdown "Rap"
 createMusicDropdown("Rap", {
     ["Rap"] = {
+        {name = "Prank", id = "79806224002996"},
+        {name = "Plug", id = "96730733724533"},
+        {name = "No Hate Please", id = "74775475147801"},
+        {name = "Prank", id = "125693967623045"},
+        {name = "Shops 2", id = "118808878147142"},
+        {name = "Terra", id = "119825256314153"},
+        {name = "Trap Sound", id = "125636136707501"},
+        {name = "Viciado em coca", id = "87672414740471"},
+        {name = "W17", id = "106231505841465"},
+        {name = "collab dos goats", id = "123499700733208"},
+        {name = "Europa", id = "77864465803579"},
+        {name = "Ela ta Chapada", id = "99333448689558"},
+        {name = "quem me amava", id = "122532900279907"},
         {name = "hate me", id = "131378414686961"},
         {name = "dinheros vo lucra", id = "101510849415517"},
         {name = "outer space", id = "89902169445636"},
@@ -733,5 +753,21 @@ createMusicDropdown("Ingles", {
         {name = "No More", id = "1846458016"},
         {name = "Grant - Are We Still Young (feat. Juneau)", id = "5410086445"},
         {name = "Clair De Lune-Piano", id = "1838457617"}
+    }
+}, "Option 1")
+
+-- Dropdown "Rock"
+createMusicDropdown("Rock", {
+    ["Rock"] = {
+        {name = "Silent Meteor", id = "140397610798305"},
+        {name = "青のグルーヴ～走り出せ、今～", id = "134321659580108"},
+        {name = "The Zero Line Encore", id = "140692650736608"},
+        {name = "Laughing at walls", id = "102939961761756"},
+        {name = "～Keep Moving～", id = "134616831922589"},
+        {name = "Icaro's Song", id = "107706601856588"},
+        {name = "From The Darkness", id = "104613550884827"},
+        {name = "8-bit", id = "131735683871396"},
+        {name = "Mare", id = "103953736675768"},
+        {name = "JudgeTime", id = "98020632489875"}
     }
 }, "Option 1")
