@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://sagazxsitex.vercel.app/api/raw/loader-lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/psychoSAGAZ/SAGAZx-Hubx/refs/heads/main/Loader.lua"))()
